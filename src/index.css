@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --blood-red: #c0392b;
+  --deep-red: #7b0d1e;
+  --crimson: #e74c3c;
+  --near-black: #0a0a0a;
+  --off-white: #f5f0eb;
+  --accent: #ff6b6b;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-accent: 'DM Serif Display', serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--near-black);
+  color: var(--off-white);
+  font-family: var(--font-body);
+  cursor: none;
+  overflow-x: clip; /* overflow:hidden rompe ScrollTrigger pins */
+}
+
+a, button, [role="button"] {
+  cursor: none;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a0a0a; }
+::-webkit-scrollbar-thumb { background: var(--blood-red); border-radius: 2px; }
+
+.font-display { font-family: var(--font-display); }
+.font-accent  { font-family: var(--font-accent); }
+
+.glass {
+  background: rgba(10, 10, 10, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(192, 57, 43, 0.2);
+}
+
+.text-gradient-red {
+  background: linear-gradient(90deg, var(--crimson), var(--accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  text-align: left;
+  border: none;
+  min-height: 100svh;
+  display: block;
+}
